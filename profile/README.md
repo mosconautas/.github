@@ -22,6 +22,7 @@ Libs TypeScript modulares para construir aplicações: cada pacote resolve uma c
 | [time.js](https://github.com/mosconautas/time.js) | Datas, horários, durações e intervalos com suporte a fuso horário, baseado em date-fns |
 | [crypto.js](https://github.com/mosconautas/crypto.js) | Identificadores (UUID, ULID, KSUID, CUID), JWT/JWS e compressão |
 | [test.js](https://github.com/mosconautas/test.js) | Utilitários de teste: abstrações de mock e spy para Jest |
+| [chrono.js](https://github.com/mosconautas/chrono.js) | Extração de datas e horários a partir de texto |
 
 ### Configuração e infraestrutura
 
@@ -68,6 +69,7 @@ Libs TypeScript modulares para construir aplicações: cada pacote resolve uma c
 | [sms.js](https://github.com/mosconautas/sms.js) | Envio de SMS com Zenvia |
 | [push.js](https://github.com/mosconautas/push.js) | Contratos para envio de notificações push |
 | [chat.js](https://github.com/mosconautas/chat.js) | Contratos e modelos de mensagem para integrações de chat |
+| [whatsapp.js](https://github.com/mosconautas/whatsapp.js) | Integração com WhatsApp via Baileys |
 
 ### Integrações
 
@@ -80,6 +82,7 @@ Libs TypeScript modulares para construir aplicações: cada pacote resolve uma c
 | [purchase.js](https://github.com/mosconautas/purchase.js) | Contratos e modelo de transação para validação de compras |
 | [worksheet.js](https://github.com/mosconautas/worksheet.js) | Leitura de planilhas Google Sheets, XLSX e CSV |
 | [avtoolkit.js](https://github.com/mosconautas/avtoolkit.js) | Ferramentas de áudio e vídeo com FFmpeg |
+| [calendar.js](https://github.com/mosconautas/calendar.js) | Modelos e contratos para calendários e eventos |
 
 ### Inteligência artificial
 
@@ -87,6 +90,7 @@ Libs TypeScript modulares para construir aplicações: cada pacote resolve uma c
 |---|---|
 | [llm.js](https://github.com/mosconautas/llm.js) | Contratos para modelos de linguagem: prompts, saída estruturada, agentes e ferramentas |
 | [langchain.js](https://github.com/mosconautas/langchain.js) | Implementação de LLM, agentes e embeddings com LangChain |
+| [classifier.js](https://github.com/mosconautas/classifier.js) | Classificação de texto com embeddings, protótipos e LLM |
 
 ### Em desenvolvimento
 
@@ -96,5 +100,7 @@ Libs TypeScript modulares para construir aplicações: cada pacote resolve uma c
 | [tiktok.js](https://github.com/mosconautas/tiktok.js) | Integração com TikTok (em desenvolvimento) |
 
 ## Contribuindo
+
+Para criar uma nova lib, use o [plugin.template.js](https://github.com/mosconautas/plugin.template.js).
 
 Cada repositório tem seu próprio `CONTRIBUTING.md`. Para reportar uma vulnerabilidade, siga o `SECURITY.md` do repositório em vez de abrir uma issue pública.
